@@ -1,0 +1,4 @@
+:root { --primary: #2c3e50; --accent: #3498db; } 
+body { font-family: 'Segoe UI', sans-serif; background: #f4f7f6; margin: 0; } 
+.sidebar { width: 250px; background: var(--primary); height: 100vh; color: white; position: fixed; } 
+.content { margin-left: 250px; padding: 20px; } 
